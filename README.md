@@ -1,5 +1,4 @@
-
-<div align="center">
+﻿<div align="center">
 
 <img src="https://raw.githubusercontent.com/oliverzxr/oliverzxr/main/oliver-banner.gif" width="100%" alt="Oliver coding on a rainy night — animated pixel art" />
 
@@ -17,13 +16,13 @@
 
 i'm a computer science student at the **Federal University of Alagoas (UFAL)**, also studying systems analysis and development at Anhanguera.
 
-interested in web development and software engineering, with a focus on building applications and understanding how things work.
+interested in software engineering, full-stack development, and applied AI, with a focus on building reliable applications, solving real-world problems, and contributing to open-source software.
 
 ## tech & tools
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=js,ts,react,nodejs,sqlite,c,py,git,githubactions,vercel&theme=dark" alt="JavaScript, TypeScript, React, Node.js, SQLite, C, Python, Git, GitHub Actions and Vercel" />
+<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,py,c,postgres,sqlite,docker,git,githubactions,vercel&theme=dark" alt="JavaScript, TypeScript, React, Next.js, Node.js, Python, C, PostgreSQL, SQLite, Docker, Git, GitHub Actions and Vercel" />
 
 </div>
 
