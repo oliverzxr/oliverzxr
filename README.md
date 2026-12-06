@@ -1,6 +1,6 @@
-﻿<div align="center">
+<div align="center">
 
-<img src="https://raw.githubusercontent.com/oliverzxr/oliverzxr/main/oliver-banner.gif" width="100%" alt="Oliver coding on a rainy night — animated pixel art" />
+<img src="./oliverzxr-hq.gif" width="100%" alt="Rainy night workspace — animated pixel art" />
 
 # hey, i'm oliver!
 
@@ -9,20 +9,23 @@
 *building things, breaking them, figuring out why.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-631C2B?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/oliverzxr/)
+[![Email](https://img.shields.io/badge/Email-631C2B?style=flat-square&logo=gmail&logoColor=white)](mailto:rodrigo.oliver.code@gmail.com)
 
 </div>
 
 ## about me
 
-i'm a computer science student at the **Federal University of Alagoas (UFAL)**, also studying systems analysis and development at Anhanguera.
+i'm interested in software engineering, full-stack development, and applied AI.
 
-interested in software engineering, full-stack development, and applied AI, with a focus on building reliable applications, solving real-world problems, and contributing to open-source software.
+i build applications that solve practical problems, with a particular interest in software architecture, reliability, and automation.
+
+currently building personal projects and contributing to open-source software.
 
 ## tech & tools
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,py,c,postgres,sqlite,docker,git,githubactions,vercel&theme=dark" alt="JavaScript, TypeScript, React, Next.js, Node.js, Python, C, PostgreSQL, SQLite, Docker, Git, GitHub Actions and Vercel" />
+<img src="https://skillicons.dev/icons?i=js,ts,py,c,react,nextjs,nodejs,tailwind,vite,postgres,sqlite,supabase,docker,git,githubactions,vercel&theme=dark&perline=8" alt="Languages, frameworks, databases and development tools" />
 
 </div>
 
